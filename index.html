@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cadastro de Alunos</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background:#e39aec;
+        }
+
+        .container{
+            width:400px;
+            margin:auto;
+            margin-top:30px;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        input{
+            width:100%;
+            padding:8px;
+            margin:5px 0;
+        }
+
+        button{
+            width:100%;
+            padding:10px;
+            background:rgb(177, 15, 217);
+            color:rgb(255, 255, 255);
+            border:none;
+            cursor:pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Cadastro de Alunos</h2>
+
+<form action="/cadastro" method="post">
+
+<input type="text" name="nome" placeholder="Nome Completo">
+
+<input type="email" name="email" placeholder="E-mail">
+
+<input type="text" name="telefone" placeholder="Telefone">
+
+<input type="text" name="cpf" placeholder="CPF">
+
+<input type="text" name="cidade" placeholder="Cidade">
+
+<input type="text" name="estado" placeholder="Estado">
+
+<input type="text" name="curso" placeholder="Curso">
+
+<input type="number" name="idade" placeholder="Idade">
+
+<input type="password" name="senha" placeholder="Senha">
+
+<button type="submit">Cadastrar</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
